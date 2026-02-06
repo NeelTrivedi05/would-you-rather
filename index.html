@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="A modern, interactive Would You Rather game with multiple categories and premium design.">
+    <title>Would You Rather | Premium Challenge</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,900&family=Plus+Jakarta+Sans:wght@400;600;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container">
+        <h1>Would You Rather?</h1>
+
+        <div id="category-selector" class="category-selector">
+            <!-- Categories will be injected here -->
+        </div>
+
+        <div class="game-card">
+            <div class="options-container">
+                <button id="option-a" class="option-btn a">
+                    <span class="option-text" id="option-a-text">Loading...</span>
+                </button>
+
+                <div class="vs-badge">VS</div>
+
+                <button id="option-b" class="option-btn b">
+                    <span class="option-text" id="option-b-text">Loading...</span>
+                </button>
+            </div>
+
+            <div class="stats">
+                <div>Total Responses: <span id="votes-count">0</span></div>
+                <div>Category: <span id="current-category-label">Deep</span></div>
+            </div>
+        </div>
+        <div class="action-buttons">
+            <button id="analyze-btn" class="analyze-btn">Analyze My Personality 🔮</button>
+            <button id="reset-btn" class="reset-btn">Start Over 🔄</button>
+        </div>
+    </div>
+
+    <!-- Results Modal -->
+    <div id="result-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <h2 id="modal-title">Your Personality Profile</h2>
+            <div class="modal-body">
+                <div class="character-match">
+                    <p class="match-label">You are most like:</p>
+                    <h3 id="character-name">Analysis Pending...</h3>
+                    <p id="character-desc" class="character-desc">...</p>
+                </div>
+
+                <div class="traits-container" id="traits-container">
+                    <!-- Traits bars will be injected here -->
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
